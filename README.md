@@ -2,9 +2,8 @@
 
 [![Website](https://img.shields.io/website?label=https://www.cuttice.com/&style=for-the-badge&url=https://www.cuttice.com/)](https://www.cuttice.com/)
 
-## I'm a Software Engineer
 
-- 🌱 Doing Frontend and Backend
+- 🌱 Doing Frontend and Mobile App development
 - ⚡ I'm an Amateur Photographer
 
 <br />
